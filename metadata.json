@@ -1,0 +1,7 @@
+{
+  "name": "Copy of QRIS Dynamic Generator & AI Editor",
+  "description": "A tool to convert Static QRIS to Dynamic QRIS with custom amounts, featuring Gemini 2.5 Flash Image for AI image editing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
